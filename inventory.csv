@@ -1,0 +1,4 @@
+item_id,current_stock,reorder_point,supplier_id
+Raw_Metal,676,153,S1
+Circuit_Boards,690,168,S2
+Finished_Goods,91,50,

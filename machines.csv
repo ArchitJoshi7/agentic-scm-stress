@@ -1,0 +1,6 @@
+machine_id,name,daily_capacity,bottleneck_risk
+M1,Machine 1,124,Low
+M2,Machine 2,95,Low
+M3,Machine 3,87,High
+M4,Machine 4,80,Medium
+M5,Machine 5,130,Low
